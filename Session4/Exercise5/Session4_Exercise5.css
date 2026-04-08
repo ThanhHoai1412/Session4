@@ -1,0 +1,39 @@
+/* Tiêu đề màu cam đậm */
+.title {
+    color: orange;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* Dòng "Cascading Style Sheets (CSS)" màu xanh */
+.intro {
+    font-size: 28px;
+    color: blue;
+}
+
+/* Đoạn văn màu đỏ */
+.description {
+    color: red;
+    font-size: 26px;
+}
+
+/* Hộp tip nền vàng nhạt, viền cam */
+.tip-box {
+    background-color: #fff9d6;
+    border-left: 10px solid orange;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+/* Chữ "Tip:" màu cam đậm */
+.tip {
+    color: orange;
+    font-weight: bold;
+}
+
+/* Chữ "cascading" tô vàng đậm */
+.highlight {
+    color: orange;
+    font-weight: bold;
+}

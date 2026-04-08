@@ -1,0 +1,52 @@
+/* Tổng thể trang */
+body {
+    background-color: #fff8dc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Khung chính */
+.container {
+    background-color: #fff8dc;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Tiêu đề */
+.title {
+    font-size: 60px;
+    color: #0016a8;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* Câu trích dẫn */
+.quote {
+    font-size: 40px;
+    margin-bottom: 60px;
+}
+
+/* Ẩn checkbox */
+#toggle {
+    display: none;
+}
+
+/* Nút bình thường */
+.button {
+    padding: 20px 50px;
+    font-size: 32px;
+    background-color: #f2f2f2;
+    border: 3px solid gray;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+/* Khi checkbox được bật → đổi màu nút */
+#toggle:checked + .button {
+    background-color: #1fa21f; /* xanh lá */
+    color: white;
+    border-color: #0e6d0e;
+}
